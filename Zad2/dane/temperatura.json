@@ -1,0 +1,32 @@
+[
+  {
+    "czujnik": "czujnik1",
+    "wartosc": 21.11112564615295,
+    "jednostka": "C",
+    "czas": "2025-10-23T20:42:38.763077"
+  },
+  {
+    "czujnik": "czujnik1",
+    "wartosc": 21.11112564615295,
+    "jednostka": "C",
+    "czas": "2025-10-23T20:42:40.792441"
+  },
+  {
+    "czujnik": "czujnik1",
+    "wartosc": 21.11112564615295,
+    "jednostka": "C",
+    "czas": "2025-10-23T20:42:42.839005"
+  },
+  {
+    "czujnik": "czujnik1",
+    "wartosc": 21.11112564615295,
+    "jednostka": "C",
+    "czas": "2025-10-23T20:42:44.862010"
+  },
+  {
+    "czujnik": "czujnik1",
+    "wartosc": 21.11112564615295,
+    "jednostka": "C",
+    "czas": "2025-10-23T20:42:46.880953"
+  }
+]
